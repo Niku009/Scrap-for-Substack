@@ -1,0 +1,32 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# --- Virtualenv ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Playwright local browser cache (if it ever lands in-tree) ---
+ms-playwright/
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Run artifacts ---
+run.log
+*.log
